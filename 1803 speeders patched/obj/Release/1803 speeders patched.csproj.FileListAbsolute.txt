@@ -1,0 +1,8 @@
+C:\Users\Matt\source\repos\1803 speeders patched\bin\Release\1803 speeders patched.dll
+C:\Users\Matt\source\repos\1803 speeders patched\bin\Release\1803 speeders patched.pdb
+C:\Users\Matt\source\repos\1803 speeders patched\bin\Release\ScriptHookVDotNet3.dll
+C:\Users\Matt\source\repos\1803 speeders patched\obj\Release\1803 speeders patched.csproj.AssemblyReference.cache
+C:\Users\Matt\source\repos\1803 speeders patched\obj\Release\1803 speeders patched.csproj.CoreCompileInputs.cache
+C:\Users\Matt\source\repos\1803 speeders patched\obj\Release\1803 speeders patched.csproj.CopyComplete
+C:\Users\Matt\source\repos\1803 speeders patched\obj\Release\1803 speeders patched.dll
+C:\Users\Matt\source\repos\1803 speeders patched\obj\Release\1803 speeders patched.pdb

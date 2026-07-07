@@ -1,0 +1,8 @@
+C:\Users\Matt\source\repos\1803 Speeders\obj\Debug\1803 Speeders.csproj.AssemblyReference.cache
+C:\Users\Matt\source\repos\1803 Speeders\obj\Debug\1803 Speeders.csproj.CoreCompileInputs.cache
+C:\Users\Matt\source\repos\1803 Speeders\bin\Debug\1803 Speeders.dll
+C:\Users\Matt\source\repos\1803 Speeders\bin\Debug\1803 Speeders.pdb
+C:\Users\Matt\source\repos\1803 Speeders\obj\Debug\1803 Speeders.csproj.CopyComplete
+C:\Users\Matt\source\repos\1803 Speeders\obj\Debug\1803 Speeders.dll
+C:\Users\Matt\source\repos\1803 Speeders\obj\Debug\1803 Speeders.pdb
+C:\Users\Matt\source\repos\1803 Speeders\bin\Debug\ScriptHookVDotNet3.dll
